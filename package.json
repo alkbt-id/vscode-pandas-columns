@@ -1,0 +1,32 @@
+{
+  "name": "pandas-columns",
+  "displayName": "Pandas Columns",
+  "description": "Column name suggestions for pandas DataFrames in Jupyter notebooks, taken from the running kernel.",
+  "version": "0.1.0",
+  "publisher": "alkbt-id",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alkbt-id/vscode-pandas-columns.git"
+  },
+  "engines": {
+    "vscode": "^1.106.0"
+  },
+  "categories": ["Data Science", "Notebooks"],
+  "keywords": ["pandas", "dataframe", "jupyter", "completion"],
+  "activationEvents": ["onNotebook:jupyter-notebook"],
+  "extensionDependencies": ["ms-toolsai.jupyter"],
+  "main": "./out/extension.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "npm run build && node --test test/*.test.js",
+    "package": "npm run build && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "~1.106.0",
+    "@vscode/vsce": "^4.1.1",
+    "typescript": "^7.1.2"
+  }
+}
